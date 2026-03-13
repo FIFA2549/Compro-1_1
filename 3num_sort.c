@@ -1,30 +1,27 @@
 #include <stdio.h>
 
 void main(){
-    int x,y,z;
-    scanf("%d %d %d",&x,&y,&z);
-    if(x <= y && x <= z){
-        if(y <= z){
-            printf("%d %d %d",x,y,z);
+   int r,c;
+   scanf("%d %d",&r, &c);
+   int arr[r][c];
+
+   for(int i = 0; i < r;i++){
+        for(int j = 0; j < c; j++){
+            arr[i][j] = 0;
         }
-        else {
-            printf("%d %d %d",x,z,y);
+   }
+   int k;
+   scanf("%d",&k);
+   for(int i = 0; i < k; i++){
+        int a,b;
+        scanf("%d %d",&a, &b);
+        arr[a - 1][b - 1] = i+1;
+   }
+
+   for(int i = 0; i < r;i++){
+        for(int j = 0; j < c; j++){
+            printf("%d ", arr[i][j]);
         }
-    }
-    else if (y <= x && y <= z){
-        if(x <= z){
-            printf("%d %d %d",y,x,z);
-        }
-        else {
-            printf("%d %d %d",y,z,x);
-        }
-    }
-    else{
-        if(x <= y){
-            printf("%d %d %d",z,x,y);
-        }
-        else {
-            printf("%d %d %d",z,y,x);
-        }
-    }
+        printf("\n");
+   }
 }

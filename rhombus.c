@@ -5,6 +5,7 @@ int main (){
     scanf("%d",&n);
     for(int i = 0 ;i<=n/2;i++){
         for(int h = 0; h<n/2-i;h++){
+            printf("%d",h);
             printf(" ");
         }
         for(int j = 0; j<=i*2; j++){
