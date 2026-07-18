@@ -1,0 +1,272 @@
+===================================================================
+ DELETED FILES REPORT  (2026-07-18)
+ repo: D:\c
+===================================================================
+
+[1] EMPTY / UNFINISHED FILES (ไฟล์ว่าง/เขียนค้าง)
+-------------------------------------------------------------------
+  01_basics/tutorail.c
+  04_numbers/SeriesOfWhatSign.c
+  12_scratch/random_test.c
+  12_scratch/Untitled1.c
+  quiz5/CountFrequency.c
+
+[2] DUPLICATE FILES (ซ้ำกับ Red/green/Blue - เนื้อหาตรงกัน)
+-------------------------------------------------------------------
+  02_conditions/RCCoord.c
+  03_loops/Star-Dash Weave.c
+  03_loops/UnionJack.c
+
+[3] BUILD ARTIFACTS + EMPTIED FOLDERS 01-11 (.exe/.o ที่ไม่จำเป็น)
+-------------------------------------------------------------------
+  01_basics/Hello.exe
+  01_basics/measeed3.exe
+  01_basics/measeed3.o
+  01_basics/ptr.exe
+  01_basics/ptr.o
+  01_basics/tutorail.exe
+  01_basics/tutorail.o
+  [folder removed] 01_basics/
+  02_conditions/Accounting2.exe
+  02_conditions/Accounting2.o
+  02_conditions/AreaUnitConversion.exe
+  02_conditions/AreaUnitConversion.o
+  02_conditions/Distance.exe
+  02_conditions/Distance.o
+  02_conditions/Doublex.exe
+  02_conditions/Doublex.o
+  02_conditions/Due_date.exe
+  02_conditions/Due_date.o
+  02_conditions/Leap_year.exe
+  02_conditions/Leap_year.o
+  02_conditions/Passwhat.exe
+  02_conditions/Passwhat.o
+  02_conditions/Pythagoras1.exe
+  02_conditions/Pythagoras1.o
+  02_conditions/RCCoord.exe
+  02_conditions/RCCoord.o
+  02_conditions/RowCounting.exe
+  02_conditions/RowCounting.o
+  02_conditions/Total Income.exe
+  02_conditions/Total Income.o
+  02_conditions/accounting.exe
+  02_conditions/accounting.o
+  02_conditions/bmi.exe
+  02_conditions/bmi.o
+  02_conditions/erroe.exe
+  02_conditions/erroe.o
+  02_conditions/fish.exe
+  02_conditions/fish.o
+  02_conditions/gradient.exe
+  02_conditions/gradient.o
+  02_conditions/green_tea.exe
+  02_conditions/green_tea.o
+  02_conditions/how to break.exe
+  02_conditions/how to break.o
+  02_conditions/operselect.exe
+  02_conditions/operselect.o
+  02_conditions/pythagoras2.exe
+  02_conditions/pythagoras2.o
+  02_conditions/reserve_3_vans.exe
+  02_conditions/reserve_3_vans.o
+  02_conditions/reserve_van.exe
+  02_conditions/reserve_van.o
+  02_conditions/road_side_shop.exe
+  02_conditions/road_side_shop.o
+  02_conditions/survival_bag_basic.exe
+  02_conditions/survival_bag_basic.o
+  02_conditions/xyz.exe
+  02_conditions/xyz.o
+  [folder removed] 02_conditions/
+  03_loops/AsteriskBurst.exe
+  03_loops/Digital_Signal_Graph.exe
+  03_loops/Digital_Signal_Graph.o
+  03_loops/ReversePrint.exe
+  03_loops/ReversePrint.o
+  03_loops/Star-Dash Weave.exe
+  03_loops/Star-Dash Weave.o
+  03_loops/UnionJack.exe
+  03_loops/UnionJack.o
+  03_loops/forward_backward_print.exe
+  03_loops/forward_backward_print.o
+  03_loops/hori_bar_graph.exe
+  03_loops/hori_bar_graph.o
+  03_loops/limits.exe
+  03_loops/limits.o
+  03_loops/lop.exe
+  03_loops/lop.o
+  03_loops/mountain_top.exe
+  03_loops/mountain_top.o
+  03_loops/muti_table.exe
+  03_loops/muti_table.o
+  03_loops/muti_while.exe
+  03_loops/muti_while.o
+  03_loops/number_stairs2.exe
+  03_loops/number_stairs2.o
+  03_loops/print_loop2.exe
+  03_loops/print_loop2.o
+  03_loops/resever_numstari.exe
+  03_loops/resever_numstari.o
+  03_loops/rhombus.exe
+  03_loops/rhombus.o
+  03_loops/starDash 2.exe
+  03_loops/starDash 2.o
+  03_loops/vertical_bar_graph_basic.exe
+  03_loops/vertical_bar_graph_basic.o
+  [folder removed] 03_loops/
+  04_numbers/CountInRange.exe
+  04_numbers/CountInRange.o
+  04_numbers/Extremely Difficult.exe
+  04_numbers/Extremely Difficult.o
+  04_numbers/MaxCount.exe
+  04_numbers/MaxCount.o
+  04_numbers/Number Occurrence.exe
+  04_numbers/Number Occurrence.o
+  04_numbers/Number Splitter 1.exe
+  04_numbers/Number Splitter 1.o
+  04_numbers/Number spliter 2.exe
+  04_numbers/Number spliter 2.o
+  04_numbers/OddVsEven.exe
+  04_numbers/OddVsEven.o
+  04_numbers/ReadyToSumUp.exe
+  04_numbers/ReadyToSumUp.o
+  04_numbers/SummingUp.exe
+  04_numbers/SummingUp.o
+  04_numbers/countAndSum.exe
+  04_numbers/countAndSum.o
+  04_numbers/count_max.exe
+  04_numbers/count_max.o
+  04_numbers/count_target_number.exe
+  04_numbers/count_target_number.o
+  04_numbers/count_vote.exe
+  04_numbers/count_vote.o
+  04_numbers/divisibility_sum.exe
+  04_numbers/divisibility_sum.o
+  04_numbers/lucky_number.exe
+  04_numbers/lucky_number.o
+  04_numbers/oddvseven 2.exe
+  04_numbers/oddvseven 2.o
+  04_numbers/sum_d.exe
+  04_numbers/sum_d.o
+  [folder removed] 04_numbers/
+  05_arrays/ArrayRing.exe
+  05_arrays/ArrayRing.o
+  05_arrays/AvgXY.exe
+  05_arrays/AvgXY.o
+  05_arrays/any_max_consec.exe
+  05_arrays/any_max_consec.o
+  05_arrays/array_derivative.o
+  05_arrays/array_updown.exe
+  05_arrays/array_updown.o
+  05_arrays/array_zone.exe
+  05_arrays/array_zone.o
+  05_arrays/jigsaw_testtt.exe
+  05_arrays/jigsaw_testtt.o
+  05_arrays/middleMax-MinV20.exe
+  05_arrays/middleMax-MinV20.o
+  05_arrays/onehot.exe
+  05_arrays/onehot.o
+  05_arrays/target_max_consec.exe
+  05_arrays/target_max_consec.o
+  05_arrays/target_num_consec2.exe
+  05_arrays/target_num_consec2.o
+  [folder removed] 05_arrays/
+  06_matrix/2d.exe
+  06_matrix/2d.o
+  06_matrix/Pooling.exe
+  06_matrix/Pooling.o
+  06_matrix/PrintArray2DRequest.exe
+  06_matrix/PrintArray2DRequest.o
+  06_matrix/matrix_switch.exe
+  06_matrix/matrix_switch.o
+  06_matrix/saddle_point.exe
+  06_matrix/saddle_point.o
+  06_matrix/sum_matrix_diff.exe
+  06_matrix/sum_matrix_diff.o
+  06_matrix/transpose_matrix.exe
+  06_matrix/transpose_matrix.o
+  [folder removed] 06_matrix/
+  07_strings/[isUnique].exe
+  07_strings/[isUnique].o
+  07_strings/bigram.exe
+  07_strings/bigram.o
+  07_strings/mease_test.exe
+  07_strings/mease_test.o
+  07_strings/message1.exe
+  07_strings/message1.o
+  07_strings/message2.exe
+  07_strings/message2.o
+  [folder removed] 07_strings/
+  08_sorting/3num_sort.exe
+  08_sorting/3num_sort.o
+  08_sorting/consider_order.exe
+  08_sorting/consider_order.o
+  08_sorting/swap.exe
+  08_sorting/swap.o
+  08_sorting/swap_min.exe
+  08_sorting/swap_min.o
+  08_sorting/trigle.exe
+  08_sorting/trigle.o
+  [folder removed] 08_sorting/
+  09_statistics/(find_top_student.exe
+  09_statistics/(find_top_student.o
+  09_statistics/ExanmSumm.exe
+  09_statistics/ExanmSumm.o
+  09_statistics/StudentScores.exe
+  09_statistics/StudentScores.o
+  09_statistics/TeamSplitter.exe
+  09_statistics/TeamSplitter.o
+  09_statistics/aveage.exe
+  09_statistics/aveage.o
+  09_statistics/average_and_variance1.exe
+  09_statistics/average_and_variance1.o
+  09_statistics/average_and_variance2.exe
+  09_statistics/average_and_variance2.o
+  09_statistics/average_dervative.exe
+  09_statistics/average_dervative.o
+  09_statistics/average_score.exe
+  09_statistics/average_score.o
+  09_statistics/best_student.exe
+  09_statistics/best_student.o
+  09_statistics/passornot.exe
+  09_statistics/passornot.o
+  09_statistics/qu1.exe
+  09_statistics/qu1.o
+  09_statistics/qualified_examinees.exe
+  09_statistics/qualified_examinees.o
+  09_statistics/team2.exe
+  09_statistics/team2.o
+  [folder removed] 09_statistics/
+  10_games/GACHA.exe
+  10_games/GACHA.o
+  10_games/Kamehameha.exe
+  10_games/Kamehameha.o
+  10_games/RPSSet.exe
+  10_games/RPSSet.o
+  10_games/RockPapScis.exe
+  10_games/RockPapScis.o
+  10_games/competion.exe
+  10_games/competion.o
+  10_games/the_voice_basic.exe
+  10_games/the_voice_basic.o
+  [folder removed] 10_games/
+  11_data_systems/Google Map.exe
+  11_data_systems/Google Map.o
+  11_data_systems/car_park_map.exe
+  11_data_systems/car_park_map.o
+  11_data_systems/data_record_and_retrieval.exe
+  11_data_systems/data_record_and_retrieval.o
+  11_data_systems/path_finding.exe
+  11_data_systems/path_finding.o
+  [folder removed] 11_data_systems/
+
+===================================================================
+NOTE: โฟลเดอร์ quiz5, final62_2, 'mid2 65', lab_ta เก็บไว้เหมือนเดิม
+      12_scratch เก็บไว้ (ลบเฉพาะไฟล์ว่าง/ขยะ)
+===================================================================
+
+[4] ORPHAN ARTIFACTS ของไฟล์ว่างที่ลบไป
+-------------------------------------------------------------------
+  quiz5/CountFrequency.exe
+  quiz5/CountFrequency.o
+  12_scratch/Untitled1.o
